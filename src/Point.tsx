@@ -1,7 +1,14 @@
-import { useRef, useState, type FormEvent } from 'react'
+import { useRef, useState, type FormEvent, type MouseEvent } from 'react'
 import type { Point as PointData, Transcript } from './contract.ts'
 import type { Change, Item } from './log.ts'
 import { issues } from './verify.ts'
+
+/** El segundo clic de un doble clic caería en el botón que acaba de aparecer en el mismo lugar. */
+const once = (event: MouseEvent) => {
+  if (event.detail < 2) return
+  event.preventDefault()
+  event.stopPropagation()
+}
 
 type Props = { item: Item; transcript: Transcript; active: boolean; onShow: (line: number) => void; onChange: (change: Change, message: string) => Promise<void> }
 const shortDay = (day: string) => new Date(`${day}T12:00:00Z`).toLocaleDateString('es', { day: 'numeric', month: 'long', timeZone: 'UTC' })
@@ -56,7 +63,7 @@ export function Point({ item, transcript, active, onShow, onChange }: Props) {
         </>
       )}
       {mode === 'read' && (
-        <div className="acts">
+        <div className="acts" onClickCapture={once}>
           {status === 'por revisar' && !problems.length && (
             <button type="button" className="primary" onClick={() => act({ action: 'aprueba', id }, 'aprobado')}>Aprobar</button>
           )}
