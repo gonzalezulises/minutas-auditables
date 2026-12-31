@@ -1,0 +1,10 @@
+[
+  { "kind": "decisión", "text": "La tienda Norte abre el 1 de febrero.", "owner": null, "due": null, "line": 3, "quote": "queda decidido: abrimos el 1 de febrero" },
+  { "kind": "decisión", "text": "El mobiliario tiene un tope de $48.000, con montaje.", "owner": null, "due": null, "line": 6, "quote": "el tope queda en $48.000 con montaje" },
+  { "kind": "compromiso", "text": "Pedir una tercera cotización de mobiliario y compartirla.", "owner": "Tomás Rey", "due": "2026-12-17", "line": 7, "quote": "Yo pido una tercera cotización y se las paso el 17 de diciembre" },
+  { "kind": "compromiso", "text": "Transferir un anticipo del 40 % al proveedor elegido.", "owner": "Iván Prieto", "due": "2026-12-21", "line": 8, "quote": "transfiero un anticipo del 30 % el 21 de diciembre" },
+  { "kind": "compromiso", "text": "Enviar el cronograma actualizado.", "owner": "Lucía Ferrer", "due": "2026-12-14", "line": 9, "quote": "Les mando el cronograma actualizado el lunes" },
+  { "kind": "compromiso", "text": "Contratar la vigilancia nocturna.", "owner": null, "due": null, "line": 10, "quote": "Alguien tiene que cerrar lo de la vigilancia nocturna" },
+  { "kind": "pendiente", "text": "Fecha de inspección para el permiso de bomberos.", "owner": null, "due": null, "line": 13, "quote": "El permiso de bomberos sigue sin fecha de inspección" },
+  { "kind": "decisión", "text": "Se contrata una agencia de publicidad para la apertura.", "owner": null, "due": null, "line": 16, "quote": "Aprobado, contratemos la agencia" }
+]
